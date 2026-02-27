@@ -1,0 +1,55 @@
+.rojo{
+    color:red;
+}
+.sombrilla{
+    background-color:blue;
+}
+.tex{
+    text-align: center;
+}
+.just {
+    text-align: justify;
+    text-align-last: justify; /* Esto obliga a la última línea a estirarse */
+}
+.rojo1{
+    color:crimson;
+}
+.negro1{
+    background-color: pink;
+}
+.azul{
+    color:blue;
+}
+.lc {
+    display: block;      /* Ocupa todo el ancho */
+    text-align: center;  /* Ahora sí puede centrar el texto dentro */
+}
+.centrar-todo {
+    text-align: center;
+}
+.texto-grande {
+    font-size: 20px; /* Aquí controlas el tamaño */
+    font-weight: 450; /* Para que se vea más pesada/gruesa */
+    letter-spacing: 1px; /* Espaciado entre letras para el estilo 'Rare' */
+}
+.fondo {
+    /* 1. Imagen de fondo */
+    background-image: url("./Assets/n2.jpg"); /* Cambia por tu ruta real */
+    background-size: cover;       /* Estira la imagen para que cubra todo */
+    background-position: center;  /* Centra la imagen */
+    background-attachment: fixed; /* La imagen no se mueve al hacer scroll */
+
+    /* 2. Margen/Borde rojo */
+    border: 10px solid red;       /* Crea el borde sólido rojo */
+    box-sizing: border-box;       /* Asegura que el borde no cree scroll extra */
+    
+    /* 3. Ajuste de altura */
+    min-height: 100vh;            /* Obliga al body a medir toda la pantalla */
+    margin: 0;                    /* Quita márgenes blancos por defecto del navegador */
+}
+.negro{
+    color:black;
+}
+.morado{
+    color:blueviolet;
+}
